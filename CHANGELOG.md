@@ -1,6 +1,13 @@
 # CHANGELOG
 
-本檔記錄「HHH 商品改品 SOP（公用維護版）」的版本變更。
+本檔記錄「Goods Rebirth（夺舍商品）— HHH 商品改品 SOP（公用維護版）」的版本變更。
+
+## v1.1 — 2026-12-30
+
+- 更名：本工作流英文名稱改為 **Goods Rebirth**（中文：夺舍商品；舊稱「改品工作流」）。
+- GitHub repo 更名：`hhh-product-rewrite-public` → `hhh-goods-rebirth-public`（舊網址自動轉址）。
+- 同步更新 README／SKILL.md／references/改品SOP.md 的標題與名稱；SKILL 的 `name` 改為 `hhh-goods-rebirth`。
+- 規則內容不變（同 v1.0）。
 
 ## v1.0 — 2026-12-30
 
